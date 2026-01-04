@@ -1,0 +1,37 @@
+{
+  "name": "polymarket-notifier",
+  "version": "1.0.0",
+  "description": "A notification system for early-active Polymarket markets",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "tsx src/main.ts",
+    "test": "vitest --run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest --coverage",
+    "clear-data": "node scripts/clear-data.js",
+    "test-api": "node scripts/test-api.js"
+  },
+  "keywords": [
+    "polymarket",
+    "notifications",
+    "trading",
+    "markets"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.5.0",
+    "fast-check": "^4.5.3",
+    "node-fetch": "^3.3.2",
+    "vitest": "^4.0.16"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.0.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
